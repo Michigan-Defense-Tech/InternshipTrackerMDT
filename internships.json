@@ -1559,15 +1559,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Contracts Intern Summer 2027",
-    "location": "Broomfield, Colorado, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/133925BR/Contracts-Intern-Summer-2027",
-    "date_found": "2026-12-23",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Contracts Intern Summer 2027 Cedar Rapids IA",
     "location": "Cedar Rapids, Iowa, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131487BR/Contracts-Intern-Summer-2027-Cedar-Rapids-IA",
@@ -1622,6 +1613,15 @@
   },
   {
     "company": "BAE Systems",
+    "title": "Customer Analyst Intern Summer 2027",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/132613BR/Customer-Analyst-Intern-Summer-2027",
+    "date_found": "2026-12-27",
+    "disciplines": [],
+    "category": "non-engineering"
+  },
+  {
+    "company": "BAE Systems",
     "title": "Cyber Security Software Developer Internship",
     "location": "Falls Church, Virginia, United States",
     "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
@@ -1671,6 +1671,15 @@
     "location": "Fort Wayne, Indiana, United States",
     "url": "https://jobs.baesystems.com/global/en/job/132843BR/Electrical-Engineering-Intern-C4ISR-Summer-2027",
     "date_found": "2026-12-25",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "BAE Systems",
+    "title": "Electrical Engineering Intern Summer 2027",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/132825BR/Electrical-Engineering-Intern-Summer-2027",
+    "date_found": "2026-12-27",
     "disciplines": [],
     "category": "engineering"
   },
@@ -1811,15 +1820,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Industrial Engineering Intern II Summer 2027 Nashua NH",
-    "location": "Nashua, New Hampshire, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131670BR/Industrial-Engineering-Intern-II-Summer-2027-Nashua-NH",
-    "date_found": "2026-12-22",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Industrial Engineering Intern III Summer 2027 Greenlawn NY",
     "location": "Greenlawn, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131950BR/Industrial-Engineering-Intern-III-Summer-2027-Greenlawn-NY",
@@ -1892,15 +1892,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Material Engineering Co op III Spring Summer 2027 or Summer Fall 2027",
-    "location": "Cedar Rapids, Iowa, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/129786BR/Material-Engineering-Co-op-III-Spring-Summer-2027-or-Summer-Fall-2027",
-    "date_found": "2026-12-11",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Mechanical Engineering Internship Summer 2027",
     "location": "Wayne, New Jersey, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131346BR/Mechanical-Engineering-Internship-Summer-2027",
@@ -1919,15 +1910,6 @@
   },
   {
     "company": "BAE Systems",
-    "title": "Payloads Systems Intern Summer 2027",
-    "location": "Broomfield, Colorado, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/134002BR/Payloads-Systems-Intern-Summer-2027",
-    "date_found": "2026-12-24",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "BAE Systems",
     "title": "Program Management Intern III Summer 2027 Wayne NJ",
     "location": "Wayne, New Jersey, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131963BR/Program-Management-Intern-III-Summer-2027-Wayne-NJ",
@@ -1943,6 +1925,15 @@
     "date_found": "2026-12-27",
     "disciplines": [],
     "category": "engineering"
+  },
+  {
+    "company": "BAE Systems",
+    "title": "Programmer Analyst Intern Summer 2027",
+    "location": "Fort Wayne, Indiana, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/132614BR/Programmer-Analyst-Intern-Summer-2027",
+    "date_found": "2026-12-27",
+    "disciplines": [],
+    "category": "software"
   },
   {
     "company": "BAE Systems",
@@ -2031,15 +2022,6 @@
     "location": "San Diego, California, United States",
     "url": "https://jobs.baesystems.com/global/en/job/129576BR/Software-Engineering-Intern-III-Summer-2027-Onsite",
     "date_found": "2026-12-26",
-    "disciplines": [],
-    "category": "software"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Software Engineering Intern III Summer 2027 Onsite",
-    "location": "Fort Wayne, Indiana, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/131092BR/Software-Engineering-Intern-III-Summer-2027-Onsite",
-    "date_found": "2026-12-25",
     "disciplines": [],
     "category": "software"
   },
@@ -5859,8 +5841,8 @@
     "company": "MIT Lincoln Laboratory",
     "title": "Summer Research Program Intern 2027, Applied Space Systems (Group 09-97)",
     "location": "Lexington, MA, US",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Applied-Space-Systems-%28Group-09-97%29-MA-02420/1461051700/",
-    "date_found": "2026-12-23",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Applied-Space-Systems-%28Group-09-97%29-MA-02420/1459971900/",
+    "date_found": "2026-12-18",
     "disciplines": [],
     "category": "engineering"
   },
@@ -5868,8 +5850,8 @@
     "company": "MIT Lincoln Laboratory",
     "title": "Summer Research Program Intern 2027, Applied Space Systems (Group 09-97)",
     "location": "Lexington, MA, US",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Applied-Space-Systems-%28Group-09-97%29-MA-02420/1459971900/",
-    "date_found": "2026-12-18",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Applied-Space-Systems-%28Group-09-97%29-MA-02420/1461051700/",
+    "date_found": "2026-12-23",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6354,8 +6336,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
-    "date_found": "2026-09-29",
+    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
+    "date_found": "2026-12-08",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6363,8 +6345,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
-    "date_found": "2026-12-08",
+    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
+    "date_found": "2026-09-29",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6390,8 +6372,8 @@
     "company": "MITRE",
     "title": "Systems Engineering Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118208/Systems-Engineering-Intern",
-    "date_found": "2026-12-18",
+    "url": "https://careers.mitre.org/us/en/job/R117634/Systems-Engineering-Intern",
+    "date_found": "2026-09-29",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6399,8 +6381,8 @@
     "company": "MITRE",
     "title": "Systems Engineering Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R117634/Systems-Engineering-Intern",
-    "date_found": "2026-09-29",
+    "url": "https://careers.mitre.org/us/en/job/R118208/Systems-Engineering-Intern",
+    "date_found": "2026-12-18",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11422,15 +11404,6 @@
   },
   {
     "company": "Textron",
-    "title": "2027 Intern Naval Architecture Engineer Marine New Orleans La",
-    "location": "New Orleans, LA",
-    "url": "https://careers.textron.com/new-orleans-la/2027-intern-naval-architecture-engineer-marine-new-orleans-la/229E5258E6C04AE096AC14D8DE88C3A8/job/",
-    "date_found": "2026-10-04",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "Textron",
     "title": "2027 Intern Production Planner Marine New Orleans La",
     "location": "New Orleans, LA",
     "url": "https://careers.textron.com/new-orleans-la/2027-intern-production-planner-marine-new-orleans-la/0731ECDA194C4D30AE1A019C19494550/job/",
@@ -11446,15 +11419,6 @@
     "date_found": "2026-09-06",
     "disciplines": [],
     "category": "engineering"
-  },
-  {
-    "company": "Textron",
-    "title": "2027 Intern Software Engineer Electronic Systems Hunt Valley Md",
-    "location": "Hunt Valley, MD",
-    "url": "https://careers.textron.com/hunt-valley-md/2027-intern-software-engineer-electronic-systems-hunt-valley-md/3B34A4E98D3D4EF490A17870488B3E2E/job/",
-    "date_found": "2026-11-22",
-    "disciplines": [],
-    "category": "software"
   },
   {
     "company": "Textron",
