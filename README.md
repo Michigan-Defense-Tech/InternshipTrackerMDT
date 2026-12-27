@@ -1,3 +1,5 @@
+# THIS IS THE LINK: https://michigan-defense-tech.github.io/InternshipTrackerMDT/
+
 # Defense Industry Internship Tracker
 
 Automated daily scan of internship postings at major U.S. defense contractors.
