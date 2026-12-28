@@ -1820,6 +1820,15 @@
   },
   {
     "company": "BAE Systems",
+    "title": "Industrial Engineering Intern II Summer 2027 Nashua NH",
+    "location": "Nashua, New Hampshire, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/131670BR/Industrial-Engineering-Intern-II-Summer-2027-Nashua-NH",
+    "date_found": "2026-12-28",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "BAE Systems",
     "title": "Industrial Engineering Intern III Summer 2027 Greenlawn NY",
     "location": "Greenlawn, New York, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131950BR/Industrial-Engineering-Intern-III-Summer-2027-Greenlawn-NY",
@@ -1892,6 +1901,15 @@
   },
   {
     "company": "BAE Systems",
+    "title": "Material Engineering Co op III Spring Summer 2027 or Summer Fall 2027",
+    "location": "Cedar Rapids, Iowa, United States",
+    "url": "https://jobs.baesystems.com/global/en/job/129786BR/Material-Engineering-Co-op-III-Spring-Summer-2027-or-Summer-Fall-2027",
+    "date_found": "2026-12-28",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "BAE Systems",
     "title": "Mechanical Engineering Internship Summer 2027",
     "location": "Wayne, New Jersey, United States",
     "url": "https://jobs.baesystems.com/global/en/job/131346BR/Mechanical-Engineering-Internship-Summer-2027",
@@ -1907,15 +1925,6 @@
     "date_found": "2026-12-25",
     "disciplines": [],
     "category": "non-engineering"
-  },
-  {
-    "company": "BAE Systems",
-    "title": "Payloads Systems Intern Summer 2027",
-    "location": "Broomfield, Colorado, United States",
-    "url": "https://jobs.baesystems.com/global/en/job/134002BR/Payloads-Systems-Intern-Summer-2027",
-    "date_found": "2026-12-27",
-    "disciplines": [],
-    "category": "engineering"
   },
   {
     "company": "BAE Systems",
@@ -6372,8 +6381,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
-    "date_found": "2026-12-08",
+    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
+    "date_found": "2026-09-29",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6381,8 +6390,8 @@
     "company": "MITRE",
     "title": "Systems Engineer Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R117610/Systems-Engineer-Intern",
-    "date_found": "2026-09-29",
+    "url": "https://careers.mitre.org/us/en/job/R118177/Systems-Engineer-Intern",
+    "date_found": "2026-12-08",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6408,8 +6417,8 @@
     "company": "MITRE",
     "title": "Systems Engineering Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R117634/Systems-Engineering-Intern",
-    "date_found": "2026-09-29",
+    "url": "https://careers.mitre.org/us/en/job/R118208/Systems-Engineering-Intern",
+    "date_found": "2026-12-18",
     "disciplines": [],
     "category": "engineering"
   },
@@ -6417,8 +6426,8 @@
     "company": "MITRE",
     "title": "Systems Engineering Intern",
     "location": "McLean, Virginia, United States of America",
-    "url": "https://careers.mitre.org/us/en/job/R118208/Systems-Engineering-Intern",
-    "date_found": "2026-12-18",
+    "url": "https://careers.mitre.org/us/en/job/R117634/Systems-Engineering-Intern",
+    "date_found": "2026-09-29",
     "disciplines": [],
     "category": "engineering"
   },
@@ -10323,42 +10332,6 @@
     "category": "engineering"
   },
   {
-    "company": "SAIC",
-    "title": "Business Management Summer Intern",
-    "location": "Reston, VA, United States",
-    "url": "https://jobs.saic.com/jobs/18587705-business-management-summer-intern",
-    "date_found": "2026-12-27",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "SAIC",
-    "title": "Business Management Summer Intern",
-    "location": "Remote Work, VA, United States",
-    "url": "https://jobs.saic.com/jobs/18587707-business-management-summer-intern",
-    "date_found": "2026-12-27",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "SAIC",
-    "title": "Business Management Summer Intern",
-    "location": "Remote Work, AL, United States",
-    "url": "https://jobs.saic.com/jobs/18587706-business-management-summer-intern",
-    "date_found": "2026-12-27",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "SAIC",
-    "title": "Technical Intern",
-    "location": "Reston, VA, United States",
-    "url": "https://jobs.saic.com/jobs/18485645-technical-intern",
-    "date_found": "2026-12-27",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
     "company": "SambaNova Systems",
     "title": "AI Performance Engineer Intern ",
     "location": "Austin, Texas, United States; San Jose, California, United States",
@@ -11557,21 +11530,12 @@
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Battery Test Lab Undergraduate Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Battery-Test-Lab-Undergraduate-Intern_R016885",
-    "date_found": "2026-11-05",
+    "title": "2027 Business Operations Intern",
+    "location": "2 Locations",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Business-Operations-Intern_R017423",
+    "date_found": "2026-12-28",
     "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Chemical Propulsion Graduate Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Chemical-Propulsion-Graduate-Intern_R016672",
-    "date_found": "2026-09-23",
-    "disciplines": [],
-    "category": "engineering"
+    "category": "non-engineering"
   },
   {
     "company": "The Aerospace Corporation",
@@ -11584,12 +11548,21 @@
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Communication Architectures Modeling and Analysis Engineering Undergraduate Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Communication-Architectures-Modeling-and-Analysis-Engineering-Undergraduate-Intern_R017009",
-    "date_found": "2026-10-28",
+    "title": "2027 Communication and Signals Processing Undergraduate Intern",
+    "location": "Chantilly, VA",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Communication-and-Signals-Processing-Undergraduate-Intern_R017570",
+    "date_found": "2026-12-28",
     "disciplines": [],
-    "category": "engineering"
+    "category": "non-engineering"
+  },
+  {
+    "company": "The Aerospace Corporation",
+    "title": "2027 Computer Science/Data Engineering Grad Intern",
+    "location": "El Segundo, CA",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436",
+    "date_found": "2026-12-28",
+    "disciplines": [],
+    "category": "software"
   },
   {
     "company": "The Aerospace Corporation",
@@ -11602,46 +11575,19 @@
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Defensive Cyber Operations Undergrad Intern",
+    "title": "2027 Defensive Cyber Operations Grad Intern",
     "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Undergrad-Intern_R017011",
-    "date_found": "2026-11-10",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "software"
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Digital Communication Grad Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Digital-Communication-Grad-Intern_R016966",
-    "date_found": "2026-10-23",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Digital Communication Undergraduate Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Digital-Communication-Undergraduate-Intern_R016948",
-    "date_found": "2026-10-21",
-    "disciplines": [],
-    "category": "non-engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Digital Signals & RF Engineering Grad Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Digital-Signals---RF-Engineering-Grad-Intern_R016952",
-    "date_found": "2026-11-06",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Digital Signals & RF Engineering Undergrad Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Digital-Signals---RF-Engineering-Undergrad-Intern_R016951",
-    "date_found": "2026-11-03",
+    "title": "2027 Dynamic Environments Undergraduate Intern",
+    "location": "2 Locations",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Huntsville-AL/XMLNAME-2027-Dynamic-Environments-Undergraduate-Intern_R017243",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11674,6 +11620,24 @@
   },
   {
     "company": "The Aerospace Corporation",
+    "title": "2027 Electronic Components Grad Intern",
+    "location": "El Segundo, CA",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Grad-Intern_R017284",
+    "date_found": "2026-12-28",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "The Aerospace Corporation",
+    "title": "2027 Electronic Components Lab Undergrad Intern",
+    "location": "El Segundo, CA",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Lab-Undergrad-Intern_R017285",
+    "date_found": "2026-12-28",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "The Aerospace Corporation",
     "title": "2027 Embedded Software Engineering Grad Intern",
     "location": "El Segundo, CA",
     "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950",
@@ -11683,19 +11647,19 @@
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Emerging Missions Flight Dynamics Graduate Intern",
-    "location": "4 Locations",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Colorado-Springs-CO/XMLNAME-2027-Emerging-Missions-Flight-Dynamics-Graduate-Intern_R016629",
-    "date_found": "2026-09-23",
+    "title": "2027 Enterprise REsiliency Modeling and Simulation Graduate Intern",
+    "location": "Chantilly, VA",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Enterprise-REsiliency-Modeling-and-Simulation-Graduate-Intern_R017077",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "engineering"
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Enterprise Performance Modeling and Simulation Graduate Intern",
-    "location": "Colorado Springs, CO",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Colorado-Springs-CO/XMLNAME-2027-Enterprise-Performance-Modeling-and-Simulation-Graduate-Intern_R016942",
-    "date_found": "2026-11-11",
+    "title": "2027 Explosives Systems Graduate Intern",
+    "location": "El Segundo, CA",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Explosives-Systems-Graduate-Intern_R017303",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11710,19 +11674,10 @@
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Guidance, Navigation, and Control (GNC) Graduate Intern",
+    "title": "2027 Flight Loads Structural Dynamics Undergraduate Intern",
     "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Guidance--Navigation--and-Control--GNC--Graduate-Intern_R016512",
-    "date_found": "2026-09-09",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Guidance, Navigation, and Control Graduate Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Guidance--Navigation--and-Control-Graduate-Intern_R017214",
-    "date_found": "2026-11-12",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Undergraduate-Intern_R016671",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11737,39 +11692,12 @@
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Hardware Security Engineering Undergrad  Intern",
-    "location": "2 Locations",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Undergrad--Intern_R016954",
-    "date_found": "2026-11-11",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
     "title": "2027 Lidar Graduate Intern",
     "location": "El Segundo, CA",
     "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Lidar-Graduate-Intern_R017199",
     "date_found": "2026-11-12",
     "disciplines": [],
     "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Lidar Undergraduate Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Lidar-Undergraduate-Intern_R017200",
-    "date_found": "2026-11-12",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Modeling and Simulation Graduate Intern - Communication and Ground Architectures",
-    "location": "2 Locations",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Modeling-and-Simulation-Graduate-Intern---Communication-and-Ground-Architectures_R016654",
-    "date_found": "2026-09-22",
-    "disciplines": [],
-    "category": "non-engineering"
   },
   {
     "company": "The Aerospace Corporation",
@@ -11782,19 +11710,10 @@
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Photonics Technologies Graduate Intern",
+    "title": "2027 Operations and Manufacturing Process Undergraduate Intern",
     "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Photonics-Technologies-Graduate-Intern_R016926",
-    "date_found": "2026-10-21",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Photonics Technologies Undergraduate Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Photonics-Technologies-Undergraduate-Intern_R016927",
-    "date_found": "2026-10-21",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Operations-and-Manufacturing-Process-Undergraduate-Intern_R017569",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11818,28 +11737,19 @@
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Propulsion Engineering Graduate Intern",
+    "title": "2027 Power and Analog Circuit Engineering Undergrad Intern",
     "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Propulsion-Engineering-Graduate-Intern_R016729",
-    "date_found": "2026-09-25",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "engineering"
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Radiation Effects Graduate Intern",
+    "title": "2027 Radio Frequency (RF) Spectrum Engineering Grad Intern",
     "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Radiation-Effects-Graduate-Intern_R016793",
-    "date_found": "2026-10-07",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Radiation Effects Undergraduate Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Radiation-Effects-Undergraduate-Intern_R016791",
-    "date_found": "2026-10-07",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Radio-Frequency--RF--Spectrum-Engineering-Grad-Intern_R017389",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11854,28 +11764,10 @@
   },
   {
     "company": "The Aerospace Corporation",
-    "title": "2027 Risk and Reliability Graduate Intern",
-    "location": "2 Locations",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Risk-and-Reliability-Graduate-Intern_R017072",
-    "date_found": "2026-10-31",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Sensor Modeling and Simulation Grad Intern",
+    "title": "2027 Sensor Modeling and Simulation Engineer Grad Intern",
     "location": "Chantilly, VA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Grad-Intern_R016875",
-    "date_found": "2026-10-17",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Sensor Modeling and Simulation Undergrad Intern",
-    "location": "Chantilly, VA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Undergrad-Intern_R016876",
-    "date_found": "2026-10-17",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "engineering"
   },
@@ -11887,24 +11779,6 @@
     "date_found": "2026-11-06",
     "disciplines": [],
     "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Signal Processing and RF Engineering Undergrad Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Signal-Processing-and-RF-Engineering-Undergrad-Intern_R016849",
-    "date_found": "2026-10-21",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Software Engineering Grad Intern",
-    "location": "2 Locations",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Software-Engineering-Grad-Intern_R016759",
-    "date_found": "2026-10-21",
-    "disciplines": [],
-    "category": "software"
   },
   {
     "company": "The Aerospace Corporation",
@@ -11921,6 +11795,15 @@
     "location": "El Segundo, CA",
     "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753",
     "date_found": "2026-09-29",
+    "disciplines": [],
+    "category": "software"
+  },
+  {
+    "company": "The Aerospace Corporation",
+    "title": "2027 Software Tools and Assurance Grad Intern",
+    "location": "El Segundo, CA",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260",
+    "date_found": "2026-12-28",
     "disciplines": [],
     "category": "software"
   },
@@ -11944,12 +11827,39 @@
   },
   {
     "company": "The Aerospace Corporation",
+    "title": "2027 Space Domain Awareness Undergraduate Intern",
+    "location": "2 Locations",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
+    "date_found": "2026-12-28",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "The Aerospace Corporation",
+    "title": "2027 Space Policy and Strategy Graduate Intern",
+    "location": "Crystal City, VA",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/Crystal-City-VA/XMLNAME-2027-Space-Policy-and-Strategy-Graduate-Intern_R017370",
+    "date_found": "2026-12-28",
+    "disciplines": [],
+    "category": "non-engineering"
+  },
+  {
+    "company": "The Aerospace Corporation",
     "title": "2027 Space Systems Architect Graduate Intern",
     "location": "3 Locations",
     "url": "https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Space-Systems-Architect-Graduate-Intern_R016773",
     "date_found": "2026-10-09",
     "disciplines": [],
     "category": "engineering"
+  },
+  {
+    "company": "The Aerospace Corporation",
+    "title": "2027 Space Systems Decision Analysis & Acquisition Research Graduate Intern",
+    "location": "2 Locations",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Space-Systems-Decision-Analysis---Acquisition-Research-Graduate-Intern_R017412",
+    "date_found": "2026-12-28",
+    "disciplines": [],
+    "category": "non-engineering"
   },
   {
     "company": "The Aerospace Corporation",
@@ -11971,28 +11881,19 @@
   },
   {
     "company": "The Aerospace Corporation",
+    "title": "2027 Thermostructures Graduate Intern",
+    "location": "El Segundo, CA",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Graduate-Intern_R017322",
+    "date_found": "2026-12-28",
+    "disciplines": [],
+    "category": "engineering"
+  },
+  {
+    "company": "The Aerospace Corporation",
     "title": "2027 Tracking Architecture and Performance Graduate Intern",
     "location": "2 Locations",
     "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Tracking-Architecture-and-Performance-Graduate-Intern_R016510",
     "date_found": "2026-09-14",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Trajectory Optimization Graduate Intern",
-    "location": "4 Locations",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Trajectory-Optimization-Graduate-Intern_R016964",
-    "date_found": "2026-11-05",
-    "disciplines": [],
-    "category": "engineering"
-  },
-  {
-    "company": "The Aerospace Corporation",
-    "title": "2027 Vehicle and Ground Concepts Grad Intern",
-    "location": "2 Locations",
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Vehicle-and-Ground-Concepts-Grad-Intern_R016300",
-    "date_found": "2026-09-07",
     "disciplines": [],
     "category": "engineering"
   },
